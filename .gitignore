@@ -85,6 +85,7 @@ list.txt
 md5.txt
 
 # Generated outputs
+output/
 *.mp4
 *.gif
 frames/
