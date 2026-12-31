@@ -66,3 +66,29 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# --- Project-specific ---
+# Compiled program
+ntl_timelapse
+
+# Local settings
+config.env
+
+# Downloaded data (tens of GB, keep out of git)
+*.tif
+*.tiff
+*.zip
+*.aria2
+*.part
+files.json
+list.txt
+md5.txt
+
+# Generated outputs
+*.mp4
+*.gif
+frames/
+*_change.png
+
+# macOS
+.DS_Store
